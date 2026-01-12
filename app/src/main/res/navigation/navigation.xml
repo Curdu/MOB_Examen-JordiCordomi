@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/afegirIncidenciaFragment">
+
+    <fragment
+        android:id="@+id/llistarIncidenciesFragment"
+        android:name="com.curdu.mob_examen_jordicordomi.a_views.LlistarIncidenciesFragment"
+        android:label="fragment_llistar_incidencies"
+        tools:layout="@layout/fragment_llistar_incidencies" />
+    <fragment
+        android:id="@+id/afegirIncidenciaFragment"
+        android:name="com.curdu.mob_examen_jordicordomi.a_views.AfegirIncidenciaFragment"
+        android:label="AfegirIncidenciaFragment" />
+</navigation>

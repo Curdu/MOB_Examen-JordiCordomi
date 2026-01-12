@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MOB_Examen-JordiCordomi</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="afegirMenuTitle">Afegir</string>
+    <string name="llistarMenuTitle">Llistar</string>
+    <string name="gravetatIncidenciaCard">Gravetat</string>
+    <string name="raoIncidenciaCard">Rao</string>
+    <string name="nomIncidenciaCard">Nom</string>
+</resources>

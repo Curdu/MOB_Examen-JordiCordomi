@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/afegirIncidenciaFragment"
+        android:title="@string/afegirMenuTitle"
+        android:icon="@drawable/outline_add_24"
+        />
+    <item
+        android:id="@+id/llistarIncidenciesFragment"
+        android:title="@string/llistarMenuTitle"
+        android:icon="@drawable/outline_format_list_bulleted_24"
+        />
+
+</menu>
